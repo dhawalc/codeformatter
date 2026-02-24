@@ -1,0 +1,2 @@
+[console_scripts]
+CodeFormatter = CodeFormatter:main
